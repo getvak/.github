@@ -8,15 +8,9 @@ We build in-house, ship with care, and believe ownership should stay with the pe
 
 ## Our products
 
-- **[Vak Agent](https://getvak.com/products/ai-agent)** — Agentic AI for operational data. Ask questions in plain language, run governed workflows, and get evidence-backed answers across web, WhatsApp, email, phone, and Slack.
-
-- **[Vak Uptrail](https://getvak.com/products/uptrail)** — Self-hostable infrastructure and cron monitoring with alerts, incident coordination, audit logs, and fully branded status pages.
-
 - **[Vak Shipyard](https://getvak.com/products/shipyard)** — Safe database change management: reviewed migrations, pre-flight validation, approval-gated writes, and support for 22 database engines.
 
 - **[Vak Signals](https://getvak.com/products/signals)** — Private audio and video recognition for mobile, edge, retail, and broadcast experiences.
-
-- **[Vak Studio](https://getvak.com/products/studio)** — Simple, GST-ready invoicing for small teams, with reusable company profiles and clean PDF output.
 
 ## Built around ownership
 
